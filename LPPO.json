@@ -2029,8 +2029,8 @@
           "id": "9ffe9764-c956-4117-9b6b-5d143c1f1fcc",
           "ordinal": 2,
           "name": "D-ATIS RWY 12",
-          "airportConditions": "TESTING",
-          "notams": "THIS IS A TEST",
+          "airportConditions": "",
+          "notams": "",
           "template": "LPPD ARR ATIS [ATIS_CODE]\r\n[TIME] EXP RNP W APCH OR RNP Y APCH\r\nRWY IN USE 12\r\n[TL]\r\n[ARPT_COND]\r\nWND TDZ [WIND]\r\n[VIS]\r\nCLD [CLOUDS]\r\nT [TEMP] DP [DEW] QNH [PRESSURE]\r\n",
           "externalGenerator": {
             "enabled": false,
@@ -4120,8 +4120,8 @@
           "id": "51d7f1a3-2171-42cf-977f-4acbff3ff6c7",
           "ordinal": 2,
           "name": "D-ATIS RWY 15",
-          "airportConditions": "TESTING",
-          "notams": "THIS IS A TEST",
+          "airportConditions": "",
+          "notams": "",
           "template": "LPLA ARR ATIS [ATIS_CODE]\r\n[TIME] EXP ILS APCH\r\nRWY IN USE 15\r\n[TL]\r\n[ARPT_COND]\r\nWND TDZ [WIND]\r\n[VIS]\r\nCLD [CLOUDS]\r\nT [TEMP] DP [DEW] QNH [PRESSURE]\r\n",
           "externalGenerator": {
             "enabled": false,
