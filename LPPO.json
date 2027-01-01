@@ -1,6 +1,8 @@
 {
   "name": "LPPO",
   "id": "5946b9e7-3e21-4536-a91c-ab342073da82",
+  "updateUrl": "https://raw.githubusercontent.com/PTvacc-LPPO/vATIS-profile/refs/heads/main/LPPO.json",
+  "updateSerial": 2027010101,
   "stations": [
     {
       "id": "c845de7b-4617-4b5f-a727-9b299d99753d",
